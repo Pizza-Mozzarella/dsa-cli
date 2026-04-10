@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# C++
+*.out
+*.exe
+
+# build
+bin/
+
+# temp files
+tmp/
+
+# problem runtime files
+*/in-run.txt
+*/out-run.txt
+
+# fails (optional: có thể giữ nếu muốn)
+# */fails/
+
+# OS 
+.DS_Store
+Thumbs.db
