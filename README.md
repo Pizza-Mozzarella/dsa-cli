@@ -15,13 +15,13 @@ This tool is designed for fast and simple DSA practice:
 ## Usage
 
 ### Create a new problem
-
+```bash
 pmcp new <type> <problem>
-
+```
 ### Run a solution
-
+```bash
 pmcp run <type> <problem> <file>
-
+```
 ---
 
 ## Workflow
@@ -31,7 +31,7 @@ code → edit in-run.txt → pmcp run → repeat
 ---
 
 ## Project Structure
-
+```bash
 problems/
 └── <type>/
     └── <problem>/
@@ -43,7 +43,7 @@ problems/
         ├── fails/
         ├── tests/
         └── solution.md
-
+```
 ---
 
 ## Notes
@@ -81,11 +81,11 @@ Công cụ CLI cơ bản với 2 chức năng chính:
 ## Cách dùng
 
 ### Tạo problem
-
+```bash
 pmcp new <type> <problem>
-
+```
 Cấu trúc:
-
+```bash
 problems/<type>/<problem>/
     bin/
     fails/
@@ -99,13 +99,13 @@ problems/<type>/<problem>/
     in-run.txt
     out-run.txt
     solution.md
-
+```
 ---
 
 ### Chạy solution
-
+```bash
 pmcp run <type> <problem> <file>
-
+```
 - main đọc từ `in-run.txt`
 - main ghi vào `out-run.txt`
 - brute ghi vào `tmp/ans.txt`
